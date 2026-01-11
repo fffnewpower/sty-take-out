@@ -1,0 +1,1 @@
+# sty-take-out
